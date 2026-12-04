@@ -1586,10 +1586,6 @@ textarea {
     color: var(--body-text-color);
 }
 
-.uppy-Dashboard-AddFiles-list {
-    border-bottom: none;
-}
-
 [role=tab][aria-selected=true] {
     border-color: var(--border-color-primary);
     color: var(--body-text-color);
